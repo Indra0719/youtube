@@ -1,0 +1,17 @@
+# build output
+build/
+*.mp4
+*.wav
+*.tmp.mp4
+list.txt
+
+# voice model (download with tools/setup_tts.sh)
+tools/models/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# os
+.DS_Store
