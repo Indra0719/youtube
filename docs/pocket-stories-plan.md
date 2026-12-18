@@ -28,7 +28,7 @@ Faceless: illustrated animation, a warm narrator, original music.
 | 3 | Bun's Last Carrot | Ready to upload |
 | 4 | Lumi the Little Firefly (afraid of the dark) | Ready to upload |
 | 5 | Milo the Turtle (never gives up) | Ready to upload |
-| 6 | The crayon who felt left out of the picture | Idea |
+| 6 | Gus the Grey Crayon (left out of the picture) | Ready to upload |
 | 7 | Pip tries a brand-new food | Idea |
 | 8 | The tiny star who wanted to shine brighter | Idea |
 | 9 | Saying sorry: two puppies and a broken block tower | Idea |
