@@ -27,7 +27,7 @@ Faceless: illustrated animation, a warm narrator, original music.
 | 2 | Drizzle the Little Cloud (the little cloud who rained at the wrong time) | Ready to upload |
 | 3 | Bun's Last Carrot | Ready to upload |
 | 4 | Lumi the Little Firefly (afraid of the dark) | Ready to upload |
-| 5 | Milo the turtle wins by not giving up | Idea |
+| 5 | Milo the Turtle (never gives up) | Ready to upload |
 | 6 | The crayon who felt left out of the picture | Idea |
 | 7 | Pip tries a brand-new food | Idea |
 | 8 | The tiny star who wanted to shine brighter | Idea |
