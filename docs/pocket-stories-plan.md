@@ -25,7 +25,7 @@ Faceless: illustrated animation, a warm narrator, original music.
 | --- | --- | --- |
 | 1 | Pip the hedgehog learns to say hello | Published Dec 18, 2026 |
 | 2 | Drizzle the Little Cloud (the little cloud who rained at the wrong time) | Ready to upload |
-| 3 | Why Bun the bunny shared her last carrot | Idea |
+| 3 | Bun's Last Carrot | Ready to upload |
 | 4 | The night-light that was afraid of the dark | Idea |
 | 5 | Milo the turtle wins by not giving up | Idea |
 | 6 | The crayon who felt left out of the picture | Idea |
