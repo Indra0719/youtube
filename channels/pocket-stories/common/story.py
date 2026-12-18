@@ -46,13 +46,13 @@ def outlined(c, txt, cx, y, size, fill='#ffffff', a=1.0, stroke='#4a2f6b'):
     c.set_source_rgba(*rgb(stroke), a); c.set_line_width(size * 0.18); c.set_line_join(cairo.LINE_JOIN_ROUND)
     c.stroke_preserve(); c.set_source_rgba(*rgb(fill), a); c.fill()
 
-def title_card(c, t, d, lines):
+def title_card(c, t, d, lines, sub='#4a2f6b'):
     a = fade(t, d, 0.6, 0.5)
     for k, ln in enumerate(lines):
         outlined(c, ln, W / 2, 380 + k * 140, 120, a=a)
     c.select_font_face('Poppins', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
     c.set_font_size(52); txt = 'Pocket Stories'; e = c.text_extents(txt)
-    c.move_to((W - e[2]) / 2 - e[0], 380 + len(lines) * 140 - 20); c.set_source_rgba(*rgb('#4a2f6b'), a); c.show_text(txt)
+    c.move_to((W - e[2]) / 2 - e[0], 380 + len(lines) * 140 - 20); c.set_source_rgba(*rgb(sub), a); c.show_text(txt)
 
 def lesson_card(c, t, d, lines, light=True):
     a = fade(t, d, 0.6, 0.6)
